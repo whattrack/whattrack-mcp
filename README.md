@@ -51,6 +51,12 @@ In VS Code the same block goes into `.vscode/mcp.json`, with `servers` in place 
 
 It only reads. It cannot buy, sell or change anything.
 
+## Try it before you install it
+
+[![WhatTrack MCP server on Glama](https://glama.ai/mcp/servers/whattrack/whattrack-mcp/badges/score.svg)](https://glama.ai/mcp/servers/whattrack/whattrack-mcp)
+
+On [Glama](https://glama.ai/mcp/servers/whattrack/whattrack-mcp) you can look through the four tools, see their quality score, and test the server online with the [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Your free key
 
 You have 100 requests a day, up to 10 a minute, and prices that are one day old. Each answer says how many requests are left. When they are used up, your assistant tells you when new ones come. The free key is for personal use. Wherever you show our prices, add a “Prices by WhatTrack” link to [whattrack.io](https://whattrack.io); the server puts that line under each answer.
