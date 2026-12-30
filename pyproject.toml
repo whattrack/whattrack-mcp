@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whattrack-mcp"
+version = "0.1.0"
+description = "UK Pokémon card prices for your AI assistant: an MCP server for the WhatTrack price API"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "HiveCore Ltd", email = "support@whattrack.io" }]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+]
+keywords = ["mcp", "pokemon", "tcg", "card prices", "gbp", "uk"]
+dependencies = ["mcp>=2.4,<3", "whattrack>=0.1.3,<0.2"]
+
+[project.scripts]
+whattrack-mcp = "whattrack_mcp:main"
+
+[project.urls]
+Homepage = "https://whattrack.io/api/"
+Documentation = "https://whattrack.io/api/docs/"
+
+[tool.setuptools.packages.find]
+where = ["src"]

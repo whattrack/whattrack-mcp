@@ -1,0 +1,107 @@
+{
+ "as_of": "2026-12-29T15:00:06Z",
+ "cards": [
+  {
+   "id": "fcbc1662-05df-4d4a-b4b3-fc50d155b655",
+   "game": "pokemon",
+   "lang": "en",
+   "name": "Umbreon ex",
+   "name_local": null,
+   "number": "110",
+   "set": {
+    "code": "MEP",
+    "name": "MEP Black Star Promos",
+    "released": "2025-09-26",
+    "total": 117
+   },
+   "variant": null,
+   "rarity": "Promo",
+   "prices": [
+    {
+     "finish": "holo",
+     "grader": null,
+     "grade": null,
+     "price": 3900,
+     "sales": 33,
+     "days": 30,
+     "low": 3500,
+     "high": 4660,
+     "basis": "uk_sales",
+     "last_sold": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "6ce854bd-fa47-48fa-a9f5-87ac46acc797",
+   "game": "pokemon",
+   "lang": "en",
+   "name": "Lapras",
+   "name_local": null,
+   "number": "131",
+   "set": {
+    "code": "30C",
+    "name": "30th Celebration",
+    "released": "2026-09-16",
+    "total": 128
+   },
+   "variant": null,
+   "rarity": "Illustration Rare",
+   "prices": [
+    {
+     "finish": "holo",
+     "grader": null,
+     "grade": null,
+     "price": 318,
+     "sales": 35,
+     "days": 30,
+     "low": 214,
+     "high": 600,
+     "basis": "uk_sales",
+     "last_sold": "2026-12-29"
+    },
+    {
+     "finish": "holo",
+     "grader": "ACE",
+     "grade": "10",
+     "price": 3312,
+     "sales": 6,
+     "days": 90,
+     "low": 2505,
+     "high": 3589,
+     "basis": "uk_sales",
+     "last_sold": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "76a50cfc-dc04-49a4-8cae-ba335158d559",
+   "game": "pokemon",
+   "lang": "en",
+   "name": "Espeon ex",
+   "name_local": null,
+   "number": "108",
+   "set": {
+    "code": "MEP",
+    "name": "MEP Black Star Promos",
+    "released": "2025-09-26",
+    "total": 117
+   },
+   "variant": null,
+   "rarity": "Promo",
+   "prices": [
+    {
+     "finish": "holo",
+     "grader": null,
+     "grade": null,
+     "price": 2700,
+     "sales": 37,
+     "days": 30,
+     "low": 2400,
+     "high": 3540,
+     "basis": "uk_sales",
+     "last_sold": "2026-12-29"
+    }
+   ]
+  }
+ ]
+}
