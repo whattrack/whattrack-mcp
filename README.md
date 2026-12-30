@@ -1,12 +1,14 @@
 # WhatTrack MCP: UK Pokémon card prices for your AI assistant
 
-**Ask your assistant what a card is worth, and get an answer from real UK sales, in pounds.**
+**What do Pokémon cards really sell for in UK live shows? Ask your assistant.**
+
+We watch UK live shows all day long and record what the cards sell for, in pounds. A price from UK sales is what the card really sold for here, not a dollar price converted. Your assistant sees how many sales stand behind it, the lowest, the highest and the day of the newest.
 
 > What does the Umbreon ex promo sell for in the UK?
 
 > Which cards of 30th Celebration cost more than £20?
 
-We record what Pokémon cards really sell for in UK live shows, all day long, and put it together with other UK sales. When a card has sold in the UK in the last 90 days, its price comes from those sales: how many there were, the lowest, the highest and the day of the newest. Without a recent UK sale you get our estimate, and the answer says so. Your assistant is told to pass that on, so you always know which one you have.
+> I was offered this Lapras for £5. Is that a good price?
 
 It works with every assistant that speaks [MCP](https://modelcontextprotocol.io), for example Claude, Cursor or VS Code.
 
@@ -53,7 +55,7 @@ It only reads. It cannot buy, sell or change anything.
 
 You have 100 requests a day, up to 10 a minute, and prices that are one day old. Each answer says how many requests are left. When they are used up, your assistant tells you when new ones come. The free key is for personal use. Wherever you show our prices, add a “Prices by WhatTrack” link to [whattrack.io](https://whattrack.io); the server puts that line under each answer.
 
-Need more, current prices or the single sales? [See the plans](https://whattrack.io/api/#plans).
+Want current prices, more requests or the single live-show sales? [See the plans](https://whattrack.io/api/#plans).
 
 ## Your data
 
@@ -61,7 +63,7 @@ The server runs on your own computer. It sends your key and the question about t
 
 ## Good to know
 
-Pokémon cards only, without pictures. Some cards have no price yet. Prices are a guide, not a valuation, so check before you spend money on the strength of one.
+Each price says whether it comes from UK sales or is an estimate. Pokémon cards only, without pictures. Some cards have no price yet. Prices are a guide, not a valuation, so check before you spend money on the strength of one.
 
 ## Work on it
 
