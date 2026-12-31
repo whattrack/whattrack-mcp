@@ -2,7 +2,7 @@
 
 **What do Pokémon cards really sell for in UK live shows? Ask your assistant.**
 
-We watch UK live shows all day long and record what the cards sell for, in pounds. A price from UK sales is what the card really sold for here, not a dollar price converted. Your assistant sees how many sales stand behind it, the lowest, the highest and the day of the newest.
+We watch UK live shows all day long and record what the cards sell for. A price from UK sales is what the card really sold for here, not a dollar price converted. Your assistant sees how many sales stand behind it, the lowest, the highest and the day of the newest.
 
 > What does the Umbreon ex promo sell for in the UK?
 
